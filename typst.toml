@@ -1,0 +1,12 @@
+[package]
+name = "amrita-ppt"
+version = "0.0.1"
+compiler = "0.12.0"
+entrypoint = "lib.typ"
+authors = ["Nithilan Rameshkumar <https://github.com/nithitsuki>"]
+license = "PROPRIETARY"
+description = "Create simple static slides using standard headings"
+repository = "https://github.com/nithitsuki/amrita-ppt-template"
+keywords = ["slides", "diapositive", "presentation"]
+categories = ["presentation", "layout", "components"]
+exclude = ["svg", "example.typ"]
