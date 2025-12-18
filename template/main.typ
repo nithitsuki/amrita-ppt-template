@@ -14,6 +14,8 @@
   event: "International Conference on Innovations",
   layout: "medium",
   date: "March 15-18, 2023",
+  dense-mode: false,
+  title-theme: "minimal",
   // team-logo: image("team-logo.svg"),
 )
 
@@ -22,7 +24,7 @@
 
 == Outline
 
-#outline()
+#outline(depth: 2)
 
 = Usage
 
