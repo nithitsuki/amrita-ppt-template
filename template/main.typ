@@ -1,4 +1,4 @@
-#import "@local/amrita-ppt:0.0.1": *
+#import "@local/amrita-ppt:0.2.0": *
 
 #show: slides.with(
   title: "A Comprehensive Presentation on Advanced Topics",
@@ -14,8 +14,8 @@
   event: "International Conference on Innovations",
   layout: "medium",
   date: "March 15-18, 2023",
-  dense-mode: false,
-  title-theme: "minimal",
+  // dense-mode: true,
+  // title-theme: "minimal",
   // team-logo: image("team-logo.svg"),
 )
 
@@ -33,7 +33,7 @@
 To start, just use the following preamble.
 
 ```typst
-#import "local/amrita-ppt:0.0.1": *
+#import "local/amrita-ppt:0.2.0": *
 
 #show: slides.with(
   title: "Insert your title here", // Required
