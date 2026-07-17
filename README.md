@@ -40,7 +40,7 @@ git clone https://github.com/nithitsuki/amrita-ppt-template.git "${XDG_DATA_HOME
 
 **macOS:**
 ```bash
-git clone https://github.com/nithitsuki/amrita-ppt-template.git ~/Library/Application/typst/packages/local/amrita-ppt/0.2.0
+git clone https://github.com/nithitsuki/amrita-ppt-template.git  ~/Library/Application\ Support/typst/packages/local/amrita-ppt/0.2.0
 ```
 
 **Windows (powershell):**
